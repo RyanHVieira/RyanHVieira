@@ -1,5 +1,6 @@
 # About me
 ### Hi, Im Ryan :)
+### Doing some cool stuff and trying to become a better coder
 
 ## Contact me
 ![](https://komarev.com/ghpvc/?username=ryanhevieira)  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ryanhevieira) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ryanhevieira@gmail.com)
